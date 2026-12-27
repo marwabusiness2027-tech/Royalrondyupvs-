@@ -1,0 +1,1 @@
+export default function NotFound() { return <section className="page"><div className="in narrow"><h1>لم نجد هذه الصفحة</h1><p className="lead" lang="en" dir="ltr">We could not find this page.</p><a className="btn gold" href="/ar">Royal Rondy</a></div></section>; }
