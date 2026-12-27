@@ -1,0 +1,33 @@
+insert into products (slug,name_ar,name_en,size_ar,size_en,summary_ar,summary_en,description_ar,description_en,features_ar,features_en,uses_ar,uses_en,howto_ar,howto_en,model,image,sort) values
+('bee-venom-cream','كريم سم النحل','Bee Venom Cream','50 مل','50 ml',
+'تركيبة كريمية ناعمة بسم النحل والزيوت المهدئة، للتدليك الموضعي والعناية بمناطق العضلات والمفاصل.',
+'A smooth cream with bee venom and soothing oils, for topical massage and care of muscle and joint areas.',
+'كريم سم النحل من Royal Rondy هو تركيبة موضعية مخصصة للعناية بمناطق العضلات والمفاصل، تجمع بين سم النحل والزيوت المهدئة والمكونات المساعدة في تركيبة كريمية ناعمة وسهلة الفرد والامتصاص. تم تطوير الكريم ليكون مناسبًا للاستخدام الموضعي والتدليك، مع التركيز على العناية بمناطق الشعور بالإجهاد العضلي.',
+'Royal Rondy Bee Venom Cream is a topical formula for muscle and joint areas. It combines bee venom, soothing oils and supporting ingredients in a smooth cream that spreads and absorbs easily. It was developed for topical use and massage, with a focus on areas that feel tired or strained.',
+array['تركيبة مدعمة بسم النحل','يحتوي على مركبات حيوية مثل الميلتين','قوام ناعم وسهل الاستخدام','مناسب للتدليك الموضعي','عبوة عملية بحجم 50 مل'],
+array['Formula enriched with bee venom','Contains bioactive compounds such as melittin','Smooth, easy-to-use texture','Suitable for topical massage','Practical 50 ml jar'],
+array['العناية الموضعية بمناطق العضلات والمفاصل','التدليك الموضعي للمناطق المجهدة','المساعدة في تخفيف الشعور بعدم الراحة العضلية','العناية بمناطق تيبس المفاصل','ضمن روتين المساج والعناية بالجسم'],
+array['Topical care of muscle and joint areas','Massage of tired areas','Helping to ease the feeling of muscle discomfort','Care of areas that feel stiff','As part of a massage and body-care routine'],
+array['نظّف المنطقة المراد استخدامها وجففها.','ضع كمية مناسبة وفق تعليمات المنتج.','وزّع الكريم بلطف على المنطقة.','التزم بتعليمات الاستخدام الموضحة على العبوة.'],
+array['Clean and dry the area.','Apply a suitable amount, following the product instructions.','Spread the cream gently over the area.','Follow the directions printed on the pack.'],
+'jar','/images/cream.webp',1),
+('bee-venom-massage-oil','زيت سم النحل للمساج','Bee Venom Massage Oil','','',
+'زيت للمساج بتركيبة تعتمد على سم النحل، يسهّل حركة اليد أثناء التدليك ويناسب مناطق الإجهاد العضلي.',
+'A massage oil based on bee venom that helps hands glide, suited to areas of muscle strain.',
+'زيت سم النحل من Royal Rondy منتج مخصص للاستخدام الموضعي والمساج، ويأتي ضمن مجموعة العناية بالعضلات والمفاصل. اختيار مناسب لمن يبحث عن زيت للتدليك الموضعي والعناية بمناطق الإجهاد العضلي.',
+'Royal Rondy Bee Venom Massage Oil is made for topical use and massage, as part of our muscle and joint care range. It suits anyone looking for an oil for topical massage and care of strained areas.',
+array['تركيبة تعتمد على سم النحل','مناسب للاستخدام أثناء جلسات المساج','يساعد على سهولة حركة اليد أثناء التدليك','مناسب للعناية بالمناطق التي تتعرض للإجهاد العضلي','تصميم عبوة أنيق وعملي'],
+array['Formula based on bee venom','Suitable for massage sessions','Helps hands glide during massage','Suited to areas exposed to muscle strain','Elegant, practical bottle'],
+array['جلسات المساج في المنزل أو مع مختص','التدليك الموضعي للعضلات المجهدة','ضمن روتين العناية بالجسم'],
+array['Massage sessions at home or with a therapist','Topical massage of tired muscles','As part of a body-care routine'],
+array['ضع كمية مناسبة على المنطقة المستهدفة.','دلّك بلطف وفق تعليمات الشركة المصنعة.','التزم بطريقة الاستخدام الموصى بها على العبوة.'],
+array['Apply a suitable amount to the area.','Massage gently, following the manufacturer''s instructions.','Follow the recommended directions on the pack.'],
+'bottle','/images/oil.webp',2);
+
+insert into faqs (q_ar,a_ar,q_en,a_en,sort) values
+('ما هو كريم سم النحل؟','كريم موضعي يعتمد على تركيبة تحتوي على سم النحل، ومخصص للتدليك والعناية بالعضلات والمفاصل.','What is bee venom cream?','A topical cream with a formula containing bee venom, made for massage and care of muscles and joints.',1),
+('ما الفرق بين الكريم والزيت؟','الكريم يأتي بقوام كريمي مناسب للتوزيع الموضعي، بينما الزيت مخصص للاستخدام أثناء المساج والتدليك.','What is the difference between the cream and the oil?','The cream has a creamy texture suited to spreading on one area, while the oil is made for use during massage.',2),
+('هل يمكن استخدام المنتج يوميًا؟','يتم تحديد عدد مرات الاستخدام وفق تعليمات الشركة المصنعة الموضحة على العبوة.','Can I use the product every day?','How often to use it is set by the manufacturer''s instructions on the pack.',3),
+('هل المنتج مناسب لجميع الأشخاص؟','لا. يجب تجنبه في حالة الحساسية من سم النحل أو أي من مكوناته. استشر الطبيب أو الصيدلي قبل الاستخدام أثناء الحمل أو الرضاعة، أو للأطفال، أو إذا كنت تتناول أدوية بانتظام.','Is it suitable for everyone?','No. Avoid it if you are allergic to bee venom or any ingredient. Ask a doctor or pharmacist before use during pregnancy or breastfeeding, for children, or if you take regular medication.',4),
+('هل يمكن استخدام الكريم مع زيت سم النحل؟','يجب الرجوع إلى تعليمات الشركة المصنعة قبل الجمع بين المنتجين.','Can I use the cream together with the oil?','Check the manufacturer''s instructions before combining the two products.',5),
+('ما حجم عبوة الكريم؟','50 مل.','What size is the cream?','50 ml.',6);
